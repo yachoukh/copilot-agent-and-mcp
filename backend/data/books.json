@@ -2,256 +2,358 @@
   {
     "id": "1",
     "title": "To Kill a Mockingbird",
-    "author": "Harper Lee"
+    "author": "Harper Lee",
+    "date": "1960-07-11",
+    "description": "Set in the American South during the 1930s, this Pulitzer Prize-winning novel follows the story of Scout Finch and her father Atticus as he defends a black man accused of rape, exploring themes of racial injustice, moral growth, and the loss of innocence."
   },
   {
     "id": "2",
     "title": "1984",
-    "author": "George Orwell"
+    "author": "George Orwell",
+    "date": "1949-06-08",
+    "description": "A dystopian social science fiction that follows Winston Smith as he rebels against the totalitarian regime of Oceania. The novel explores themes of surveillance, censorship, and the manipulation of truth."
   },
   {
     "id": "3",
     "title": "Pride and Prejudice",
-    "author": "Jane Austen"
+    "author": "Jane Austen",
+    "date": "1813-01-28",
+    "description": "A romantic novel following Elizabeth Bennet as she deals with issues of manners, upbringing, morality, education, and marriage in the society of the landed gentry of early 19th-century England."
   },
   {
     "id": "4",
     "title": "The Great Gatsby",
-    "author": "F. Scott Fitzgerald"
+    "author": "F. Scott Fitzgerald",
+    "date": "1925-04-10",
+    "description": "Set in the Jazz Age on Long Island, the novel depicts narrator Nick Carraway's interactions with mysterious millionaire Jay Gatsby and Gatsby's obsession to reunite with his former lover, Daisy Buchanan."
   },
   {
     "id": "5",
     "title": "Moby-Dick",
-    "author": "Herman Melville"
+    "author": "Herman Melville",
+    "date": "1851-10-18",
+    "description": "The epic tale of Captain Ahab's obsessive quest for revenge against Moby Dick, the white whale that bit off his leg. A complex exploration of good and evil, obsession, and nature."
   },
   {
     "id": "6",
     "title": "War and Peace",
-    "author": "Leo Tolstoy"
+    "author": "Leo Tolstoy",
+    "date": "1869-01-01",
+    "description": "An epic novel following five aristocratic families in Russia during the Napoleonic Era, exploring themes of love, war, marriage, and death."
   },
   {
     "id": "7",
     "title": "The Catcher in the Rye",
-    "author": "J.D. Salinger"
+    "author": "J.D. Salinger",
+    "date": "1951-07-16",
+    "description": "The story of 16-year-old Holden Caulfield's three days in New York City after being expelled from his boarding school, exploring themes of teenage alienation and loss of innocence."
   },
   {
     "id": "8",
     "title": "The Hobbit",
-    "author": "J.R.R. Tolkien"
+    "author": "J.R.R. Tolkien",
+    "date": "1937-09-21",
+    "description": "The adventures of home-loving hobbit Bilbo Baggins, who is convinced by the wizard Gandalf to join a group of dwarves in their quest to reclaim their mountain home from a dragon."
   },
   {
     "id": "9",
     "title": "Brave New World",
-    "author": "Aldous Huxley"
+    "author": "Aldous Huxley",
+    "date": "1932-01-01",
+    "description": "Set in a futuristic World State, the novel anticipates developments in reproductive technology, sleep-learning, psychological manipulation, and classical conditioning that combine to change society."
   },
   {
     "id": "10",
     "title": "Crime and Punishment",
-    "author": "Fyodor Dostoevsky"
+    "author": "Fyodor Dostoevsky",
+    "date": "1866-01-01",
+    "description": "A psychological novel that follows Rodion Raskolnikov, an impoverished ex-student in Saint Petersburg who formulates a plan to kill an unscrupulous pawnbroker for her money."
   },
   {
     "id": "11",
     "title": "The Odyssey",
-    "author": "Homer"
+    "author": "Homer",
+    "date": "800-BC",
+    "description": "An epic poem attributed to Homer, following the Greek hero Odysseus on his journey home after the Trojan War, encountering mythical creatures and divine interventions."
   },
   {
     "id": "12",
     "title": "The Brothers Karamazov",
-    "author": "Fyodor Dostoevsky"
+    "author": "Fyodor Dostoevsky",
+    "date": "1880-01-01",
+    "description": "A philosophical novel exploring faith, doubt, and morality through the story of a patriarch and his sons in 19th-century Russia, culminating in a murder trial."
   },
   {
     "id": "13",
     "title": "Wuthering Heights",
-    "author": "Emily Brontë"
+    "author": "Emily Brontë",
+    "date": "1847-12-01",
+    "description": "A passionate tale of love and revenge set on the Yorkshire moors, following the destructive relationship between Heathcliff and Catherine Earnshaw across two generations."
   },
   {
     "id": "14",
     "title": "Jane Eyre",
-    "author": "Charlotte Brontë"
+    "author": "Charlotte Brontë",
+    "date": "1847-10-16",
+    "description": "The story of an orphaned governess who faces hardship and finds love with her brooding employer, exploring themes of class, religion, and gender equality in Victorian England."
   },
   {
     "id": "15",
     "title": "The Divine Comedy",
-    "author": "Dante Alighieri"
+    "author": "Dante Alighieri",
+    "date": "1320-01-01",
+    "description": "An epic poem describing Dante's journey through Hell, Purgatory, and Paradise, guided by the Roman poet Virgil and Beatrice, representing divine revelation and love."
   },
   {
     "id": "16",
     "title": "The Lord of the Rings",
-    "author": "J.R.R. Tolkien"
+    "author": "J.R.R. Tolkien",
+    "date": "1954-07-29",
+    "description": "An epic fantasy trilogy following the hobbit Frodo Baggins and the Fellowship as they attempt to destroy the One Ring and defeat the Dark Lord Sauron in Middle-earth."
   },
   {
     "id": "17",
     "title": "Great Expectations",
-    "author": "Charles Dickens"
+    "author": "Charles Dickens",
+    "date": "1861-08-01",
+    "description": "The coming-of-age story of Pip, an orphan who rises from humble beginnings to great wealth through a mysterious benefactor, exploring themes of ambition, social class, and moral growth."
   },
   {
     "id": "18",
     "title": "Anna Karenina",
-    "author": "Leo Tolstoy"
+    "author": "Leo Tolstoy",
+    "date": "1878-01-01",
+    "description": "A complex novel exploring love, faith, and society through the parallel stories of Anna's tragic affair and Levin's spiritual journey in 19th-century Russian high society."
   },
   {
     "id": "19",
     "title": "Don Quixote",
-    "author": "Miguel de Cervantes"
+    "author": "Miguel de Cervantes",
+    "date": "1605-01-16",
+    "description": "The adventures of an aging nobleman who reads so many chivalric novels that he decides to become a knight-errant, accompanied by his faithful squire Sancho Panza."
   },
   {
     "id": "20",
     "title": "The Grapes of Wrath",
-    "author": "John Steinbeck"
+    "author": "John Steinbeck",
+    "date": "1939-04-14",
+    "description": "The story of the Joad family's migration from Oklahoma to California during the Great Depression, highlighting the struggles of migrant workers and social injustice."
   },
   {
     "id": "21",
     "title": "Ulysses",
-    "author": "James Joyce"
+    "author": "James Joyce",
+    "date": "1922-02-02",
+    "description": "A modernist novel following Leopold Bloom through a single day in Dublin, using stream-of-consciousness technique and paralleling Homer's Odyssey in structure."
   },
   {
     "id": "22",
     "title": "Madame Bovary",
-    "author": "Gustave Flaubert"
+    "author": "Gustave Flaubert",
+    "date": "1857-01-01",
+    "description": "The story of Emma Bovary, a doctor's wife who seeks escape from her mundane provincial life through romantic affairs and material excess, leading to tragedy."
   },
   {
     "id": "23",
     "title": "The Iliad",
-    "author": "Homer"
+    "author": "Homer",
+    "date": "800-BC",
+    "description": "An ancient Greek epic poem recounting the events of the Trojan War, focusing on the rage of Achilles and the heroic battles between Greeks and Trojans."
   },
   {
     "id": "24",
     "title": "Les Misérables",
-    "author": "Victor Hugo"
+    "author": "Victor Hugo",
+    "date": "1862-03-30",
+    "description": "Set in post-revolutionary France, this epic novel follows ex-convict Jean Valjean's redemption while exploring themes of justice, redemption, and the struggles of the poor."
   },
   {
     "id": "25",
     "title": "A Tale of Two Cities",
-    "author": "Charles Dickens"
+    "author": "Charles Dickens",
+    "date": "1859-11-26",
+    "description": "Set during the French Revolution, the novel contrasts London and Paris while following the intertwined fates of Charles Darnay and Sydney Carton in a story of sacrifice and resurrection."
   },
   {
     "id": "26",
     "title": "Fahrenheit 451",
-    "author": "Ray Bradbury"
+    "author": "Ray Bradbury",
+    "date": "1953-10-19",
+    "description": "A dystopian novel about a future society where books are banned and firemen burn them, following firefighter Guy Montag's awakening to the power of literature."
   },
   {
     "id": "27",
     "title": "Dracula",
-    "author": "Bram Stoker"
+    "author": "Bram Stoker",
+    "date": "1897-05-26",
+    "description": "The classic vampire novel that introduced Count Dracula, following the vampire's attempt to move to England and the efforts of a group to stop him."
   },
   {
     "id": "28",
     "title": "Frankenstein",
-    "author": "Mary Shelley"
+    "author": "Mary Shelley",
+    "date": "1818-01-01",
+    "description": "Often considered the first science fiction novel, it tells the story of Victor Frankenstein who creates a creature through scientific experiment, exploring themes of creation and responsibility."
   },
   {
     "id": "29",
     "title": "The Sun Also Rises",
-    "author": "Ernest Hemingway"
+    "author": "Ernest Hemingway",
+    "date": "1926-10-22",
+    "description": "Set in 1920s Paris and Spain, the novel follows Jake Barnes and his expatriate friends as they travel from Paris to Pamplona for the bullfights, depicting the 'Lost Generation.'"
   },
   {
     "id": "30",
     "title": "The Picture of Dorian Gray",
-    "author": "Oscar Wilde"
+    "author": "Oscar Wilde",
+    "date": "1890-07-01",
+    "description": "A philosophical novel about a young man whose portrait ages while he remains youthful, exploring themes of aestheticism, moral corruption, and the nature of beauty."
   },
   {
     "id": "31",
     "title": "The Count of Monte Cristo",
-    "author": "Alexandre Dumas"
+    "author": "Alexandre Dumas",
+    "date": "1844-08-28",
+    "description": "An adventure novel about Edmond Dantès, who is wrongfully imprisoned and later escapes to seek revenge against those who betrayed him, becoming the wealthy Count of Monte Cristo."
   },
   {
     "id": "32",
     "title": "The Old Man and the Sea",
-    "author": "Ernest Hemingway"
+    "author": "Ernest Hemingway",
+    "date": "1952-09-01",
+    "description": "A short novel about an aging Cuban fisherman's epic battle with a giant marlin far out in the Gulf Stream, exploring themes of perseverance and human dignity."
   },
   {
     "id": "33",
     "title": "Lolita",
-    "author": "Vladimir Nabokov"
+    "author": "Vladimir Nabokov",
+    "date": "1955-09-15",
+    "description": "A controversial novel narrated by Humbert Humbert, a literature professor obsessed with a twelve-year-old girl named Dolores, exploring themes of obsession and moral corruption."
   },
   {
     "id": "34",
     "title": "Catch-22",
-    "author": "Joseph Heller"
+    "author": "Joseph Heller",
+    "date": "1961-11-10",
+    "description": "A satirical war novel set during World War II, following bombardier John Yossarian's attempts to escape dangerous combat missions through the paradoxical military regulation 'Catch-22.'"
   },
   {
     "id": "35",
     "title": "The Stranger",
-    "author": "Albert Camus"
+    "author": "Albert Camus",
+    "date": "1942-01-01",
+    "description": "An existentialist novel following Meursault, an emotionally detached Frenchman who commits a seemingly senseless murder, exploring themes of absurdity and alienation."
   },
   {
     "id": "36",
     "title": "Rebecca",
-    "author": "Daphne du Maurier"
+    "author": "Daphne du Maurier",
+    "date": "1938-08-01",
+    "description": "A gothic novel about a young woman who marries a widowed aristocrat and moves to his estate, Manderley, where she is haunted by the memory of his deceased first wife, Rebecca."
   },
   {
     "id": "37",
     "title": "The Sound and the Fury",
-    "author": "William Faulkner"
+    "author": "William Faulkner",
+    "date": "1929-10-07",
+    "description": "A modernist novel employing stream-of-consciousness technique to tell the story of the declining Compson family in the American South through multiple perspectives."
   },
   {
     "id": "38",
     "title": "David Copperfield",
-    "author": "Charles Dickens"
+    "author": "Charles Dickens",
+    "date": "1850-11-01",
+    "description": "A bildungsroman following the life of David Copperfield from childhood to maturity, considered Dickens' most autobiographical novel exploring themes of growth and self-discovery."
   },
   {
     "id": "39",
     "title": "Gone with the Wind",
-    "author": "Margaret Mitchell"
+    "author": "Margaret Mitchell",
+    "date": "1936-06-30",
+    "description": "Set in Georgia during the Civil War and Reconstruction era, the novel follows Scarlett O'Hara's struggle to survive and rebuild her life amid the changing South."
   },
   {
     "id": "40",
     "title": "The Scarlet Letter",
-    "author": "Nathaniel Hawthorne"
+    "author": "Nathaniel Hawthorne",
+    "date": "1850-03-16",
+    "description": "Set in 17th-century Puritan Massachusetts, the novel tells the story of Hester Prynne, who bears a child out of wedlock and struggles with the consequences of her adultery."
   },
   {
     "id": "41",
     "title": "Persuasion",
-    "author": "Jane Austen"
+    "author": "Jane Austen",
+    "date": "1817-12-20",
+    "description": "Jane Austen's final novel, telling the story of Anne Elliot's second chance at love with Captain Wentworth, exploring themes of constancy, social pressure, and redemption."
   },
   {
     "id": "42",
     "title": "Emma",
-    "author": "Jane Austen"
+    "author": "Jane Austen",
+    "date": "1815-12-23",
+    "description": "A comedy of manners about Emma Woodhouse, a well-meaning but misguided young woman who fancies herself a matchmaker while remaining blind to her own romantic feelings."
   },
   {
     "id": "43",
     "title": "Sense and Sensibility",
-    "author": "Jane Austen"
+    "author": "Jane Austen",
+    "date": "1811-10-30",
+    "description": "Jane Austen's first published novel, contrasting the romantic idealism of Marianne Dashwood with the practical wisdom of her sister Elinor in matters of love and marriage."
   },
   {
     "id": "44",
     "title": "The Alchemist",
-    "author": "Paulo Coelho"
+    "author": "Paulo Coelho",
+    "date": "1988-01-01",
+    "description": "A philosophical novel about Santiago, a young Andalusian shepherd who travels from Spain to Egypt in search of a treasure, discovering the importance of following one's dreams."
   },
   {
     "id": "45",
     "title": "The Kite Runner",
-    "author": "Khaled Hosseini"
+    "author": "Khaled Hosseini",
+    "date": "2003-05-29",
+    "description": "Set in Afghanistan, the novel follows Amir's journey to redemption as he confronts his past betrayal of his servant's son Hassan against the backdrop of his country's tumultuous history."
   },
   {
     "id": "46",
     "title": "Life of Pi",
-    "author": "Yann Martel"
+    "author": "Yann Martel",
+    "date": "2001-09-11",
+    "description": "The story of Pi Patel, an Indian boy who survives 227 days stranded on a lifeboat in the Pacific Ocean with a Bengal tiger named Richard Parker, exploring themes of faith and survival."
   },
   {
     "id": "47",
     "title": "Slaughterhouse-Five",
-    "author": "Kurt Vonnegut"
+    "author": "Kurt Vonnegut",
+    "date": "1969-03-31",
+    "description": "A darkly comic anti-war novel following Billy Pilgrim's experiences during World War II and his alleged abduction by aliens, exploring the futility and destructiveness of war."
   },
   {
     "id": "48",
     "title": "Beloved",
-    "author": "Toni Morrison"
+    "author": "Toni Morrison",
+    "date": "1987-09-01",
+    "description": "Set after the American Civil War, the novel tells the story of Sethe, a former slave haunted by the ghost of her deceased daughter, exploring the psychological trauma of slavery."
   },
   {
     "id": "49",
     "title": "The Road",
-    "author": "Cormac McCarthy"
+    "author": "Cormac McCarthy",
+    "date": "2006-09-26",
+    "description": "A post-apocalyptic novel following a father and his young son as they journey through a devastated landscape, exploring themes of survival, hope, and the bond between parent and child."
   },
   {
     "id": "50",
     "title": "The Secret Garden",
-    "author": "Frances Hodgson Burnett"
+    "author": "Frances Hodgson Burnett",
+    "date": "1911-08-01",
+    "description": "A children's novel about Mary Lennox, a spoiled and sickly girl who discovers a hidden, neglected garden at her uncle's estate and works to restore it with her friends."
   },
   {
     "id": "1749802373204",
     "title": "Test Book",
-    "author": "Test Author"
+    "author": "Test Author",
+    "date": "2023-01-01",
+    "description": "A test book entry for development purposes."
   }
 ]
